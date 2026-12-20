@@ -1,0 +1,8 @@
+.next/
+node_modules/
+build/
+out/
+.env*
+*.log
+.DS_Store
+public/pending.tmp
